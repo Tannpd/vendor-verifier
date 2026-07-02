@@ -77,7 +77,7 @@ You can test the contract using GenLayer Studio or CLI using the following scena
 
 ## 🌐 Deployment & Test Evidence
 
-*   **Contract Address:** `[YOUR_DEPLOYED_CONTRACT_ADDRESS_HERE]`
+*   **Contract Address:** `0xd40CFb012a9f7AF711cc8ECf39DA009090C860fD`
 *   **Network:** `studionet`
 
 ### Worked Example (Illustrative Example)
